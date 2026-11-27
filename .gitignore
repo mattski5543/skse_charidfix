@@ -1,0 +1,13 @@
+build/
+build-dist/
+dist/
+.vs/
+out/
+CMakeUserPresets.json
+__pycache__/
+# A maintainer's own machine details for coding agents
+CLAUDE.local.md
+# The maintainer's plan and release steps
+PLAN.md
+# Nexus page text, kept with the plan
+NEXUS_DESCRIPTION.txt
