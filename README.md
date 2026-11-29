@@ -4,6 +4,8 @@
 
 An SKSE plugin for Skyrim Special Edition and Anniversary Edition.
 
+**Download:** [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/201086), or the [GitHub releases](https://github.com/mattski5543/skse_charidfix/releases).
+
 When you change your look during play with the full race menu (the `showracemenu` console command, or a mod that opens it), the game makes you a new character. Your next saves show up as a second character in the Load menu, apart from your older ones.
 
 With this mod you stay the same character. Your new saves go with your old ones.
@@ -22,7 +24,7 @@ Skyrim 1.5.97 and 1.6 or later. Not Skyrim VR.
 
 ## Install
 
-Install the zip with your mod manager. To turn the fix off, uninstall it.
+Install from [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/201086) with your mod manager. To turn the fix off, uninstall it.
 
 ## With Character Select
 
