@@ -1,5 +1,7 @@
 # Character ID Fix
 
+![Before: the same character listed three times after showracemenu. After: listed once.](docs/images/cover.png)
+
 An SKSE plugin for Skyrim Special Edition and Anniversary Edition.
 
 When you change your look during play with the full race menu (the `showracemenu` console command, or a mod that opens it), the game makes you a new character. Your next saves show up as a second character in the Load menu, apart from your older ones.
